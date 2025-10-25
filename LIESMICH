@@ -2,7 +2,7 @@
 
 ************************************************************
 *                                                          *
-*                     yfonts.sty v1.4                      *
+*                     yfonts.sty v1.5                      *
 *                                                          *
 *     Ein Makropaket fuer den Fraktursatz mit LaTeX2e      *
 *                                                          *
@@ -11,7 +11,7 @@
                                        <w.a.schmidt@gmx.net>
                                             Norbert Preining
                                      <norbert@preining.info>
-                                                  2019-04-04
+                                                  2025-10-25
 
 Das Makropaket yfonts.sty ermoeglicht die Benutzung der von
 Yannis Haralambous entworfenen altdeutschen Schriften
@@ -87,6 +87,9 @@ Beispiel zu sehen.
 
 Geschichte
 ----------
+v1.5 <2025-10-25>  Einbau eines Fixes für Umlaute von
+                   Jasper Habicht, siehe
+                   https://github.com/TeX-Live/yfonts/issues/1
 v1.4 <2019-04-04>  (NP) Verwendung der nun funktionellen und
                    verfuegbaren yinit Schriften (yinitas ist 
                    nicht in TeX Live wegen Lizenzbedingung)
