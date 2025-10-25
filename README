@@ -2,7 +2,7 @@
 
 ************************************************************
 *                                                          *
-*                     yfonts.sty v1.4                      *
+*                     yfonts.sty v1.5                      *
 *                                                          *
 *    A package for using old german fonts with LaTeX2e     *
 *                                                          *
@@ -11,7 +11,7 @@
                                        <w.a.schmidt@gmx.net>
                                             Norbert Preining
                                      <norbert@preining.info>
-                                                  2019-04-04
+                                                  2025-10-25
 
 The macro package "yfonts" provides a LaTeX interface to the
 blackletter (old german) fonts designed by Yannis
@@ -141,6 +141,9 @@ it is available in the Fraktur font only.
 
 History
 -------
+v1.5 <2025-10-25> Include a fix from Jasper Habicht for
+                  Umlauts, see
+                  https://github.com/TeX-Live/yfonts/issues/1
 v1.4 <2019-04-04> (NP) Again use the now useable yinit fonts
                   (yinitas is not available in TeX Live due
                   to license issues)
